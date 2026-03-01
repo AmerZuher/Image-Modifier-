@@ -1,0 +1,6 @@
+src/__pycache__/
+__pycache__/
+Desktop imgs/
+Mobile imgs/
+*.pyc
+.venv
